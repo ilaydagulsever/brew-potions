@@ -1,0 +1,36 @@
+{
+  "name": "brew-potions",
+  "version": "1.0.0",
+  "description": "Brew Potions - focus timer",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.brewpotions.app",
+    "productName": "Brew Potions",
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**/*",
+      "build/icon.png",
+      "supabase.config.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "signAndEditExecutable": false,
+      "icon": "build/icon.ico"
+    }
+  },
+  "author": "İlayda Nurefşan Gülsever",
+  "license": "MIT",
+  "private": true
+}
